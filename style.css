@@ -1,0 +1,580 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f8f6f1;
+    color: #292724;
+    font-family: Georgia, serif;
+}
+
+.opening {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+    position: relative;
+}
+
+.subtitle {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #998b7c;
+    margin-bottom: 28px;
+}
+
+h1 {
+    font-size: clamp(45px, 9vw, 85px);
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+h1 span {
+    color: #b59b85;
+    font-style: italic;
+}
+
+.description {
+    color: #817a72;
+    font-size: 15px;
+    margin-bottom: 35px;
+}
+
+button {
+    background: #292724;
+    color: #fff;
+    border: none;
+    padding: 15px 32px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #998b7c;
+    transform: translateY(-3px);
+}
+
+.footer {
+    position: absolute;
+    bottom: 25px;
+    color: #a69d92;
+    font-size: 11px;
+}
+
+#story {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 25px;
+}
+
+#story h2 {
+    font-size: 38px;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+#story p:last-child {
+    max-width: 450px;
+    color: #817a72;
+    line-height: 1.9;
+    font-size: 15px;
+}
+.letter {
+    max-width: 650px;
+    margin: 50px auto;
+    padding: 45px 30px;
+    background: #fffdf9;
+    border: 1px solid #eee6dc;
+    border-radius: 12px;
+    text-align: left;
+    animation: fadeIn 1s ease;
+}
+
+.letter-date {
+    text-align: center;
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #b49b8a;
+}
+
+.letter h2 {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-weight: normal;
+    margin: 25px 0;
+}
+
+.letter-content {
+    color: #625b56;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.signature {
+    margin-top: 35px;
+    font-family: Georgia, serif;
+    color: #a58b7b;
+}
+
+.hidden {
+    display: none;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* GIFT SECTION */
+
+.gift {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+    animation: fadeIn 1s ease;
+}
+
+.gift h2 {
+    font-size: 34px;
+    font-weight: normal;
+    margin-bottom: 35px;
+}
+
+/* FLOWER BUCKET */
+
+.bouquet {
+    position: relative;
+    width: 280px;
+    margin: 15px auto 35px;
+    animation: floatFlower 3s ease-in-out infinite;
+}
+
+.flowers {
+    position: relative;
+    z-index: 2;
+    font-size: 38px;
+    line-height: 1.5;
+    letter-spacing: 3px;
+    padding-bottom: 5px;
+    animation: flowerAppear 1.5s ease;
+}
+
+.wrapping {
+    width: 220px;
+    height: 150px;
+    margin: -5px auto 0;
+    background: linear-gradient(
+        135deg,
+        #e9d8cb,
+        #f5e9df,
+        #dfc9b9
+    );
+    clip-path: polygon(5% 0, 95% 0, 75% 100%, 25% 100%);
+    border-radius: 10px;
+    position: relative;
+}
+
+.ribbon {
+    position: absolute;
+    top: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #a87979;
+    font-size: 35px;
+    font-family: Georgia, serif;
+}
+
+/* LITTLE NOTE */
+
+.little-note {
+    background: #fffdf9;
+    border: 1px solid #eadfd5;
+    padding: 25px 35px;
+    margin: 10px 0 30px;
+    transform: rotate(-2deg);
+    box-shadow: 0 8px 25px rgba(80, 60, 40, 0.06);
+    color: #827064;
+    font-size: 15px;
+    line-height: 1.8;
+    animation: fadeIn 1.5s ease;
+}
+
+.little-note p:last-child {
+    font-style: italic;
+    color: #a77e7e;
+}
+
+#letterButton {
+    margin-top: 5px;
+}
+
+/* ANIMATIONS */
+
+@keyframes floatFlower {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+}
+@keyframes flowerAppear {
+    from {
+        opacity: 0;
+        transform: scale(0.7);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+.bouquet {
+    width: 280px;
+    margin: 20px auto;
+    animation: floatFlower 3s ease-in-out infinite;
+}
+
+.bouquet img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+/* PHOTOBOOTH */
+
+.photobooth {
+    min-height: 100vh;
+    padding: 80px 20px;
+    text-align: center;
+    background: #f5f1e9;
+}
+
+.photobooth h2 {
+    font-size: 36px;
+    font-weight: normal;
+    margin: 20px 0 12px;
+}
+
+.photo-description {
+    color: #8d8175;
+    font-size: 14px;
+    margin-bottom: 35px;
+}
+
+/* BODY MESIN */
+
+.booth-machine {
+    width: 250px;
+    min-height: 250px;
+    margin: 0 auto 30px;
+    padding: 18px;
+    background: linear-gradient(145deg, #e5d7c5, #c9b49c);
+    border: 3px solid #9b8068;
+    border-radius: 22px 22px 8px 8px;
+    box-shadow:
+        8px 10px 0 #a58d76,
+        0 18px 30px #5a453326;
+    position: relative;
+}
+
+/* BAGIAN ATAS MESIN */
+
+.machine-top {
+    background: #554638;
+    color: #e9ddce;
+    border-radius: 12px 12px 4px 4px;
+    padding: 15px 8px;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.machine-top p {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    margin-top: 8px;
+}
+
+/* SLOT KELUAR FOTO */
+
+.machine-slot {
+    width: 75%;
+    height: 12px;
+    margin: 18px auto 0;
+    background: #211c19;
+    border-radius: 10px;
+    box-shadow: inset 0 3px 5px #000;
+}
+
+/* AREA KERTAS FOTO */
+
+.print-area {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 5s ease-in-out;
+}
+
+.photo-strip {
+    width: 135px;
+    margin: 0 auto;
+    padding: 8px 8px 12px;
+    background: #171615;
+    color: #e9e1d7;
+    transform: translateY(-100%);
+    transition: transform 5s ease-in-out;
+}
+
+.photo-frame {
+    width: 100%;
+    height: 125px;
+    margin-bottom: 7px;
+    overflow: hidden;
+    background: #292522;
+}
+
+.photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.strip-date {
+    font-family: Arial, sans-serif;
+    font-size: 7px;
+    letter-spacing: 1.5px;
+    padding-top: 5px;
+}
+
+/* FOTO KELUAR DARI MESIN */
+
+.booth-machine.printing .print-area {
+    max-height: 300px;
+}
+
+.booth-machine.printing .photo-strip {
+    transform: translateY(0);
+}
+
+/* BAGIAN BAWAH MESIN */
+
+.machine-bottom {
+    margin-top: 16px;
+    padding: 12px 5px;
+    background: #554638;
+    color: #e9ddce;
+    border-radius: 4px 4px 10px 10px;
+    font-family: Arial, sans-serif;
+    font-size: 8px;
+    letter-spacing: 2px;
+}
+
+#printButton {
+    margin-top: 10px;
+}
+/* CAMERA EFFECT */
+
+.camera-countdown {
+    color: #fff;
+    font-family: Georgia, serif;
+    font-size: 45px;
+    font-weight: bold;
+    height: 0;
+    opacity: 0;
+    overflow: hidden;
+}
+
+.camera-countdown.show {
+    height: 55px;
+    opacity: 1;
+}
+
+.camera-flash {
+    position: fixed;
+    inset: 0;
+    background: white;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 999;
+}
+
+.camera-flash.flash {
+    animation: cameraFlash 0.45s ease;
+}
+
+@keyframes cameraFlash {
+    0% { opacity: 0; }
+    30% { opacity: 1; }
+    100% { opacity: 0; }
+}
+.photo-caption {
+    margin: 30px auto 0;
+    max-width: 300px;
+    color: #8d7967;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    font-style: italic;
+    line-height: 1.8;
+    opacity: 0;
+    transform: translateY(12px);
+    transition: all 1s ease;
+}
+
+.photo-caption.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+/* CLOSING PAGE */
+
+.closing {
+    min-height: 100vh;
+    padding: 80px 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: #eee7dc;
+}
+
+.closing-heart {
+    color: #a88c75;
+    font-size: 42px;
+    margin: 25px 0;
+    animation: heartbeat 2s infinite;
+}
+
+.closing h2 {
+    color: #393029;
+    font-family: Georgia, serif;
+    font-size: clamp(45px, 8vw, 68px);
+    font-weight: normal;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.closing-message {
+    color: #817468;
+    font-size: 14px;
+    line-height: 2;
+}
+
+.closing-date {
+    margin: 45px 0 30px;
+    color: #a18d79;
+    font-family: Arial, sans-serif;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.15);
+    }
+}
+/* MOBILE RESPONSIVE */
+
+@media screen and (max-width: 600px) {
+
+    .opening {
+        padding: 25px 20px;
+    }
+
+    .subtitle {
+        font-size: 9px;
+        letter-spacing: 3px;
+    }
+
+    h1 {
+        font-size: 48px;
+    }
+
+    .description {
+        font-size: 13px;
+    }
+
+    #story h2 {
+        font-size: 30px;
+    }
+
+    .letter {
+        width: 90%;
+        margin: 35px auto;
+        padding: 30px 22px;
+    }
+
+    .letter-content {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .gift {
+        padding: 60px 15px;
+    }
+
+    .bouquet {
+        width: 220px;
+    }
+
+    .photobooth {
+        padding: 65px 15px;
+    }
+
+    .photobooth h2 {
+        font-size: 30px;
+    }
+
+    .booth-machine {
+        width: 230px;
+    }
+
+    .photo-strip {
+        width: 125px;
+    }
+
+    .photo-frame {
+        height: 115px;
+    }
+
+    .closing {
+        padding: 60px 20px;
+    }
+
+    .closing h2 {
+        font-size: 45px;
+    }
+
+    button {
+        padding: 14px 25px;
+        font-size: 12px;
+    }
+}
